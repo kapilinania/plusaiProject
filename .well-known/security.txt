@@ -1,0 +1,6 @@
+# Security contact information for https://www.theplusai.com
+Contact: https://www.theplusai.com/#contact
+Preferred-Languages: en, hi
+Canonical: https://www.theplusai.com/.well-known/security.txt
+Expires: 2027-12-22T23:59:59.000Z
+Policy: https://www.theplusai.com/privacy-policy.html

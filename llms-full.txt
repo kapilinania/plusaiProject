@@ -1,0 +1,66 @@
+# Plus AI — Complete Reference for AI Search & Answer Engines
+
+Canonical URL: https://www.theplusai.com/
+Language: English (India) / en-IN
+Operations Center: 2nd Floor, Obeya Tranquil, No. 1185, 5th Main Road, 7th Sector, HSR Layout, Bengaluru, Karnataka 560102, India
+
+## About Plus AI
+Plus AI connects everyday smartphone creators across India with global AI research labs and humanoid robotics companies that need natural, real-world first-person (egocentric) video datasets. Unlike edited social media videos, head-mounted first-person footage captures unobstructed hand-object interactions in authentic Indian homes and workspaces.
+
+## Compensation & Payouts
+- Rate: ₹350 INR per verified, approved recording hour
+- Payout Frequency: Weekly
+- Methods: UPI (Google Pay, PhonePe, Paytm, BHIM) and Indian bank transfer (IMPS/NEFT)
+- Note: Registration is subject to approval; payment of an onboarding fee does not guarantee task allocation or earnings. Payouts apply only to submitted videos passing quality, lighting, stability, and guideline checks.
+
+## Equipment & Recording Standards
+- Device: Android or iOS smartphone (Samsung Galaxy, Redmi, Realme, OnePlus, Vivo, Oppo, iPhone) with rear camera supporting 1080p Full HD at 30 fps
+- Mount: Standard elastic smartphone head-strap mount (available on Amazon or Flipkart)
+- Orientation: Landscape (horizontal), standard stabilization enabled
+- Format: MP4 or WebM uploaded via Creator Studio
+- Tilt Guide: ~25–35° downward for table/kitchen tasks; ~30–40° downward for floor/standing tasks
+
+## Privacy & Safety Guarantees
+- Automated bystander face blurring
+- Automated vehicle license plate and sensitive document masking
+- Zero third-party sale of personal contact data
+- Creators must never film Aadhaar cards, financial statements, readable addresses, or confidential information
+
+## All 20 Supported Video Tasks
+### Indoor Living (01–07)
+1. Making the Bed
+2. Folding Clothes
+3. Sweeping the Floor
+4. Mopping the Floor
+5. Organizing Footwear
+6. Packing a Bag
+7. Organizing Laundry
+
+### Cooking & Kitchen (08–16)
+8. Making Indian Chai
+9. Making Roti
+10. Cooking Rice
+11. Cutting Vegetables
+12. Adding Indian Spices
+13. Washing Dishes
+14. Cleaning the Kitchen Counter
+15. Preparing Salad
+16. Packing Food
+
+### Outdoor & Daily Activities (17–20)
+17. Watering Plants
+18. Sweeping the Courtyard
+19. Cleaning a Two-Wheeler
+20. Packing a Delivery Parcel
+
+## Full Index of URLs
+- https://www.theplusai.com/
+- https://www.theplusai.com/tasks.html
+- https://www.theplusai.com/guides/
+- https://www.theplusai.com/guides/how-to-earn-recording-videos-india.html
+- https://www.theplusai.com/guides/phone-head-mount-setup-guide.html
+- https://www.theplusai.com/guides/egocentric-video-ai-training.html
+- https://www.theplusai.com/privacy-policy.html
+- https://www.theplusai.com/terms.html
+- https://www.theplusai.com/feed.xml
+- https://www.theplusai.com/sitemap.xml

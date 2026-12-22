@@ -1,0 +1,12 @@
+/* TEAM */
+Organization: Plus AI
+Site: https://www.theplusai.com/
+Location: 2nd Floor, Obeya Tranquil, No. 1185, 5th Main Road, 7th Sector, HSR Layout, Bengaluru, Karnataka 560102, India
+
+/* THANKS */
+Indian creators contributing everyday first-person videos for responsible AI and robotics research.
+
+/* SITE */
+Last update: 2026-12-22
+Language: English (India) / en-IN
+Standards: HTML5, CSS3, ES6+, JSON-LD Schema.org, Open Graph, RSS 2.0, PWA Manifest, llms.txt

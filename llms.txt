@@ -11,17 +11,15 @@
 - Schedule: Fully flexible, work from anywhere in India (30 minutes to 20+ hours per week depending on task availability)
 - Operations Center: 2nd Floor, Obeya Tranquil, No. 1185, 5th Main Road, 7th Sector, HSR Layout, Bengaluru, Karnataka 560102, India
 
-## Task Categories
-- Indoor Living: Making the Bed, Folding Clothes, Sweeping the Floor, Mopping the Floor, Organizing Footwear, Packing a Bag, Organizing Laundry
-- Cooking & Kitchen: Making Indian Chai, Making Roti, Cooking Rice, Cutting Vegetables, Adding Indian Spices, Washing Dishes, Cleaning the Kitchen Counter, Preparing Salad, Packing Food
-- Outdoor & Daily Activities: Watering Plants, Sweeping the Courtyard, Cleaning a Two-Wheeler, Packing a Delivery Parcel
-
-## Pages
-- [Home](https://www.theplusai.com/): Overview, how it works, sample videos, available tasks, FAQ, registration, and contact form
-- [How It Works](https://www.theplusai.com/#how-it-works): 4-step creator onboarding flow (Join, Upload Videos, Get Approved, Earn)
-- [Sample Videos](https://www.theplusai.com/#sample-videos): Real first-person video examples (Organizing the Refrigerator, Sweeping the Floor, Folding Clothes, Cutting Vegetables)
-- [Available Tasks](https://www.theplusai.com/#tasks): Full list of 20 everyday Indian video recording tasks
-- [FAQ](https://www.theplusai.com/#faq): Requirements, head mount setup, weekly UPI payments, privacy, and hours
+## Primary Pages & Topic Cluster
+- [Home](https://www.theplusai.com/): Overview, how it works, sample videos, available tasks, creator guides, FAQ, registration, and contact form
+- [20 Paid Video Tasks Catalog](https://www.theplusai.com/tasks.html): Full catalog of indoor, kitchen, and outdoor tasks with framing tips
+- [Creator Guides Hub](https://www.theplusai.com/guides/): All guides and tutorials for Plus AI contributors
+- [How to Earn ₹350/Hour Recording Videos in India](https://www.theplusai.com/guides/how-to-earn-recording-videos-india.html): Requirements, weekly UPI payouts, illustrative earnings table, approval tips
+- [Smartphone Head Mount & Camera Setup Guide](https://www.theplusai.com/guides/phone-head-mount-setup-guide.html): 1080p 30fps settings, forehead angle alignment, lighting checklist, mistakes to avoid
+- [How First-Person (Egocentric) Videos Train AI & Robots](https://www.theplusai.com/guides/egocentric-video-ai-training.html): Technical explainer on egocentric datasets, 3D hand-pose tracking, and privacy-preserving processing
+- [RSS Feed](https://www.theplusai.com/feed.xml): Syndication feed for guides and task updates
 - [Privacy Policy](https://www.theplusai.com/privacy-policy.html): How Plus AI collects, protects, and blurs sensitive data
 - [Terms of Service](https://www.theplusai.com/terms.html): Contributor terms, video submission consent, and payout conditions
 - [Contact](https://www.theplusai.com/#contact): Operations Center address in HSR Layout, Bengaluru and inquiry form
+- [Extended AI Reference](https://www.theplusai.com/llms-full.txt): Detailed single-file reference for AI answer engines

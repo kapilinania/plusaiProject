@@ -10,7 +10,6 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
 
-    <!-- Primary Images for Google Image Search -->
     <image:image>
       <image:loc>https://www.theplusai.com/images/og-plus-ai.jpg</image:loc>
       <image:title>Plus AI - Get Paid ₹350/Hour for AI &amp; Robot Training Videos</image:title>
@@ -22,7 +21,6 @@
       <image:caption>First-person egocentric video data collection using an Android or iOS smartphone and head strap mount.</image:caption>
     </image:image>
 
-    <!-- Sample Training Videos for Google Video Search -->
     <video:video>
       <video:thumbnail_loc>https://www.theplusai.com/images/posters/organizing-refrigerator.jpg</video:thumbnail_loc>
       <video:title>Organizing the Refrigerator - Plus AI Sample Video</video:title>
@@ -64,20 +62,59 @@
     </video:video>
   </url>
 
-  <!-- Privacy Policy -->
+  <!-- Full Video Tasks Catalog -->
+  <url>
+    <loc>https://www.theplusai.com/tasks.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Creator Guides Hub -->
+  <url>
+    <loc>https://www.theplusai.com/guides/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Pillar Guide 1: Earnings -->
+  <url>
+    <loc>https://www.theplusai.com/guides/how-to-earn-recording-videos-india.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Pillar Guide 2: Head Mount & Camera Setup -->
+  <url>
+    <loc>https://www.theplusai.com/guides/phone-head-mount-setup-guide.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Pillar Guide 3: Egocentric AI & Robotics Explainer -->
+  <url>
+    <loc>https://www.theplusai.com/guides/egocentric-video-ai-training.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Legal & Trust Pages -->
   <url>
     <loc>https://www.theplusai.com/privacy-policy.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.4</priority>
   </url>
 
-  <!-- Terms of Service -->
   <url>
     <loc>https://www.theplusai.com/terms.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.4</priority>
   </url>
 
 </urlset>

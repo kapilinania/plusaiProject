@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Plus AI Guides &amp; Resources</title>
+    <link>https://www.theplusai.com/guides/</link>
+    <description>Practical guides on earning ₹350/hour recording everyday first-person videos for AI and robotics training in India, smartphone head mount setup, and egocentric datasets.</description>
+    <language>en-in</language>
+    <lastBuildDate>Tue, 22 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <atom:link href="https://www.theplusai.com/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>How to Earn ₹350/Hour Recording Videos in India (2026 Guide)</title>
+      <link>https://www.theplusai.com/guides/how-to-earn-recording-videos-india.html</link>
+      <guid isPermaLink="true">https://www.theplusai.com/guides/how-to-earn-recording-videos-india.html</guid>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
+      <description>Complete walkthrough of eligibility, smartphone requirements, registration, weekly UPI/IMPS/NEFT payouts, illustrative weekly earnings, and approval tips on Plus AI.</description>
+    </item>
+
+    <item>
+      <title>Smartphone Head Mount &amp; Camera Setup Guide</title>
+      <link>https://www.theplusai.com/guides/phone-head-mount-setup-guide.html</link>
+      <guid isPermaLink="true">https://www.theplusai.com/guides/phone-head-mount-setup-guide.html</guid>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
+      <description>Recommended 1080p 30fps settings, forehead angle alignment, lighting checklist, and 6 common mistakes to avoid for crisp first-person AI training videos.</description>
+    </item>
+
+    <item>
+      <title>How First-Person (Egocentric) Videos Train AI &amp; Humanoid Robots</title>
+      <link>https://www.theplusai.com/guides/egocentric-video-ai-training.html</link>
+      <guid isPermaLink="true">https://www.theplusai.com/guides/egocentric-video-ai-training.html</guid>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
+      <description>Explainer on egocentric video datasets, 3D hand-object interaction modeling, privacy-first face blurring, and why real Indian homes improve robotics generalization.</description>
+    </item>
+
+    <item>
+      <title>20 Paid Video Recording Tasks in India - Complete Task Catalog</title>
+      <link>https://www.theplusai.com/tasks.html</link>
+      <guid isPermaLink="true">https://www.theplusai.com/tasks.html</guid>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
+      <description>Explore all 20 indoor living, cooking &amp; kitchen, and outdoor daily activities supported on Plus AI with framing tips for faster approval.</description>
+    </item>
+  </channel>
+</rss>
