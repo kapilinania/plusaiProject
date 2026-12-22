@@ -1,0 +1,37 @@
+# robots.txt for https://www.theplusai.com
+# Allow all search engines and AI discovery crawlers full access to public pages & media
+
+User-agent: *
+Allow: /
+Disallow: /scratch/
+
+# Explicitly allow major search engine crawlers & AI answer engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /images/
+
+User-agent: Googlebot-Video
+Allow: /video/
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Sitemap location
+Sitemap: https://www.theplusai.com/sitemap.xml
+
+# Host directive (preferred canonical domain)
+Host: https://www.theplusai.com

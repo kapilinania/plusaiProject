@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+
+  <!-- Homepage (Main Landing Page) -->
+  <url>
+    <loc>https://www.theplusai.com/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+
+    <!-- Primary Images for Google Image Search -->
+    <image:image>
+      <image:loc>https://www.theplusai.com/images/og-plus-ai.jpg</image:loc>
+      <image:title>Plus AI - Get Paid ₹350/Hour for AI &amp; Robot Training Videos</image:title>
+      <image:caption>Join Plus AI to record everyday first-person videos in India and earn ₹350 per approved hour with UPI and bank payouts.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.theplusai.com/images/hero_woman_cutout.webp</image:loc>
+      <image:title>Indian creator wearing smartphone head mount for Plus AI video recording</image:title>
+      <image:caption>First-person egocentric video data collection using an Android or iOS smartphone and head strap mount.</image:caption>
+    </image:image>
+
+    <!-- Sample Training Videos for Google Video Search -->
+    <video:video>
+      <video:thumbnail_loc>https://www.theplusai.com/images/posters/organizing-refrigerator.jpg</video:thumbnail_loc>
+      <video:title>Organizing the Refrigerator - Plus AI Sample Video</video:title>
+      <video:description>First-person example video of arranging fruits, vegetables, and food items neatly inside a refrigerator for AI and robotics training.</video:description>
+      <video:content_loc>https://www.theplusai.com/video/Organizing%20the%20Refrigerator.mp4</video:content_loc>
+      <video:duration>12</video:duration>
+      <video:publication_date>2026-12-22T00:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://www.theplusai.com/images/posters/sweeping-floor.jpg</video:thumbnail_loc>
+      <video:title>Sweeping the Floor - Plus AI Sample Video</video:title>
+      <video:description>First-person example video capturing everyday floor-cleaning activities using a traditional Indian broom with AI hand tracking.</video:description>
+      <video:content_loc>https://www.theplusai.com/video/Sweeping-the-Floor.mp4</video:content_loc>
+      <video:duration>2</video:duration>
+      <video:publication_date>2026-12-22T00:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://www.theplusai.com/images/posters/folding-clothes.jpg</video:thumbnail_loc>
+      <video:title>Folding Clothes - Plus AI Sample Video</video:title>
+      <video:description>First-person example video capturing natural hand movements while folding and organizing everyday clothing for AI training.</video:description>
+      <video:content_loc>https://www.theplusai.com/video/Folding%20Clothes.mp4</video:content_loc>
+      <video:duration>2</video:duration>
+      <video:publication_date>2026-12-22T00:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://www.theplusai.com/images/posters/cutting-vegetables.jpg</video:thumbnail_loc>
+      <video:title>Cutting Vegetables - Plus AI Sample Video</video:title>
+      <video:description>First-person example video recording everyday Indian kitchen activities while cutting and preparing vegetables for robotics AI.</video:description>
+      <video:content_loc>https://www.theplusai.com/video/Cutting%20Vegetables.mp4</video:content_loc>
+      <video:duration>2</video:duration>
+      <video:publication_date>2026-12-22T00:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+
+  <!-- Privacy Policy -->
+  <url>
+    <loc>https://www.theplusai.com/privacy-policy.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Terms of Service -->
+  <url>
+    <loc>https://www.theplusai.com/terms.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+</urlset>

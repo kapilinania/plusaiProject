@@ -1,0 +1,27 @@
+# Plus AI
+
+> Plus AI (https://www.theplusai.com) is an India-based AI and robotics video data collection platform where creators earn ₹350 per approved hour recording everyday first-person (egocentric) videos using a smartphone and head mount.
+
+## Key Facts
+- Website: https://www.theplusai.com/
+- Compensation: ₹350 INR per verified, approved recording hour
+- Payout Methods: Weekly direct bank transfers (IMPS/NEFT) and UPI (Google Pay, PhonePe, Paytm, BHIM)
+- Equipment Needed: Any Android or iOS smartphone recording 1080p at 30 fps plus a standard elastic phone head-strap mount
+- Privacy & Safety: Automated bystander face blurring, license plate masking, and zero third-party sale of personal contact data
+- Schedule: Fully flexible, work from anywhere in India (30 minutes to 20+ hours per week depending on task availability)
+- Operations Center: 2nd Floor, Obeya Tranquil, No. 1185, 5th Main Road, 7th Sector, HSR Layout, Bengaluru, Karnataka 560102, India
+
+## Task Categories
+- Indoor Living: Making the Bed, Folding Clothes, Sweeping the Floor, Mopping the Floor, Organizing Footwear, Packing a Bag, Organizing Laundry
+- Cooking & Kitchen: Making Indian Chai, Making Roti, Cooking Rice, Cutting Vegetables, Adding Indian Spices, Washing Dishes, Cleaning the Kitchen Counter, Preparing Salad, Packing Food
+- Outdoor & Daily Activities: Watering Plants, Sweeping the Courtyard, Cleaning a Two-Wheeler, Packing a Delivery Parcel
+
+## Pages
+- [Home](https://www.theplusai.com/): Overview, how it works, sample videos, available tasks, FAQ, registration, and contact form
+- [How It Works](https://www.theplusai.com/#how-it-works): 4-step creator onboarding flow (Join, Upload Videos, Get Approved, Earn)
+- [Sample Videos](https://www.theplusai.com/#sample-videos): Real first-person video examples (Organizing the Refrigerator, Sweeping the Floor, Folding Clothes, Cutting Vegetables)
+- [Available Tasks](https://www.theplusai.com/#tasks): Full list of 20 everyday Indian video recording tasks
+- [FAQ](https://www.theplusai.com/#faq): Requirements, head mount setup, weekly UPI payments, privacy, and hours
+- [Privacy Policy](https://www.theplusai.com/privacy-policy.html): How Plus AI collects, protects, and blurs sensitive data
+- [Terms of Service](https://www.theplusai.com/terms.html): Contributor terms, video submission consent, and payout conditions
+- [Contact](https://www.theplusai.com/#contact): Operations Center address in HSR Layout, Bengaluru and inquiry form
