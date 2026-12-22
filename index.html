@@ -61,8 +61,17 @@
 
   <!-- Performance Hints (LCP Image Preload & DNS Prefetch) -->
   <link rel="preload" as="image" href="images/hero_woman_cutout.webp" type="image/webp" fetchpriority="high">
+  <link rel="dns-prefetch" href="//www.googletagmanager.com">
   <link rel="dns-prefetch" href="//checkout.razorpay.com">
   <link rel="dns-prefetch" href="//maps.google.com">
+
+  <!-- Google Tag Manager / Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N95LFJKN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
